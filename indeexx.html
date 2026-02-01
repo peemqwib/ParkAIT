@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Parking AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+  font-family: Arial;
+  background:#f2f2f2;
+  margin:0;
+  padding:10px;
+  text-align:center;
+}
+h1{font-size:24px;}
+.camera{
+  width:100%;
+  max-width:400px;
+  border-radius:10px;
+}
+.slot{
+  margin:12px auto;
+  padding:16px;
+  width:100%;
+  max-width:500px;
+  border-radius:12px;
+  font-size:20px;
+  color:white;
+}
+.free{background:green;}
+.busy{background:red;}
+</style>
+</head>
+
+<body>
+
+<h1>🚗 ระบบตรวจจับที่จอดรถ</h1>
+
+<img class="camera"
+src="https://placehold.co/400x250?text=Camera">
+
+<div id="A1" class="slot free">ช่อง A1 : ว่าง</div>
+<div id="A2" class="slot busy">ช่อง A2 : ไม่ว่าง</div>
+
+</body>
+</html>
